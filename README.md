@@ -1,0 +1,2 @@
+# MCModsTranslator
+MinecraftのModを自動で翻訳するツール
