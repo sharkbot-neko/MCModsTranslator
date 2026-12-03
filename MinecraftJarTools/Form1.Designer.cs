@@ -66,16 +66,16 @@ namespace MinecraftJarTools
             lblJar.AutoSize = true;
             lblJar.Location = new Point(12, 15);
             lblJar.Name = "lblJar";
-            lblJar.Size = new Size(63, 15);
+            lblJar.Size = new Size(69, 15);
             lblJar.TabIndex = 0;
-            lblJar.Text = "JARファイル:";
+            lblJar.Text = "Modファイル:";
             // 
             // modPath
             // 
             modPath.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             modPath.Location = new Point(90, 11);
             modPath.Name = "modPath";
-            modPath.PlaceholderText = "JAR ファイルを選択するか、ここにドラッグ＆ドロップしてください";
+            modPath.PlaceholderText = "Modファイルを選択するか、ここにドラッグ＆ドロップしてください";
             modPath.ReadOnly = true;
             modPath.Size = new Size(966, 23);
             modPath.TabIndex = 1;
@@ -87,7 +87,7 @@ namespace MinecraftJarTools
             openMods.Name = "openMods";
             openMods.Size = new Size(100, 27);
             openMods.TabIndex = 2;
-            openMods.Text = "JARを開く...";
+            openMods.Text = "Modを開く...";
             openMods.UseVisualStyleBackColor = true;
             openMods.Click += openMods_Click;
             // 
@@ -318,7 +318,7 @@ namespace MinecraftJarTools
             statusLabel.Name = "statusLabel";
             statusLabel.Size = new Size(1156, 18);
             statusLabel.TabIndex = 9;
-            statusLabel.Text = "JAR ファイルを開いてください。";
+            statusLabel.Text = "Mod ファイルを開いてください。";
             // 
             // grid
             // 
@@ -366,7 +366,7 @@ namespace MinecraftJarTools
             MinimumSize = new Size(1024, 680);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Minecraft Mods 翻訳ツール";
+            Text = "Minecraft Mod 翻訳ツール";
             FormClosing += Form1_FormClosing;
             DragDrop += Form1_DragDrop;
             DragEnter += Form1_DragEnter;

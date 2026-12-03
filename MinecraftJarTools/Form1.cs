@@ -219,7 +219,7 @@ public partial class Form1 : Form
         hintLabel.Text = kind switch
         {
             TranslationProviderKind.GoogleWeb =>
-                "API キー不要。Google 翻訳の Web エンドポイントを利用します。大量の翻訳では制限される場合があります。",
+                "API キーは不要。Google 翻訳を利用します。大量の翻訳では制限される場合があります。",
             TranslationProviderKind.GoogleCloud =>
                 "Google Cloud Translation API (v2) の API キーを入力してください。",
             TranslationProviderKind.DeepL =>
@@ -461,7 +461,7 @@ public partial class Form1 : Form
                 UpdateStats();
                 MessageBox.Show(
                     this,
-                    "この JAR には assets/<名前空間>/lang/ 配下の言語ファイル（JSON / LANG）が見つかりませんでした。",
+                    "この Mod には言語ファイルが見つかりませんでした。",
                     "言語ファイルなし",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information);
@@ -482,7 +482,7 @@ public partial class Form1 : Form
         }
         catch (Exception ex)
         {
-            MessageBox.Show(this, "JAR の読み込みに失敗しました。\n\n" + ex.Message, "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show(this, "Mod の読み込みに失敗しました。\n\n" + ex.Message, "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
             UpdateStats();
         }
         finally
@@ -944,7 +944,7 @@ public partial class Form1 : Form
 
             var answer = MessageBox.Show(
                 this,
-                "翻訳済み JAR を保存しました。\n\n" +
+                "翻訳済み Mod を保存しました。\n\n" +
                 $"ファイル: {outputJar}\n" +
                 $"追加/置換した言語ファイル: {targetEntryName}\n\n" +
                 "注意: 元の JAR と同じ Mod の JAR を 2 つ置くと、Mod の二重読み込みでエラーになります。\n" +
